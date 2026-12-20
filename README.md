@@ -1,6 +1,6 @@
 # Francis Tallo
 
-[GitHub Pages](https://tallofm.github.io/fmtallo.github.io/) · [GitHub profile](https://github.com/tallofm)
+[GitHub Pages](https://tallofm.github.io/) · [GitHub profile](https://github.com/tallofm)
 
 A personal portfolio for my work in data science, banking technology, teaching, and AI evaluation, along with the apps and games I build.
 
@@ -30,6 +30,7 @@ Open `index.html` directly, or run `python3 -m http.server 4176 --bind 127.0.0.1
 
 ## Maintaining the portfolio
 
+- Publish the portfolio from `main` in [tallofm/tallofm.github.io](https://github.com/tallofm/tallofm.github.io). The previous project site redirects bookmarked sections and project links to this one.
 - Edit the introduction, featured cards, and biography in `index.html`. Layout and typography live in `style.css`.
 - The CV button downloads a public PDF from Google Drive. To refresh it, use **Manage versions** on the existing file and upload the new public PDF without a mobile number. This keeps the file ID and download link intact. Verify the link while signed out. Keep private documents and drafts out of the repository.
 - Add projects to the `projects` array in `portfolio.js`. Keep each `id` stable so links such as `#project/tabby` stay valid. Set `repo` to the exact public repository name when applicable. Use `demo` for a public demo URL.
